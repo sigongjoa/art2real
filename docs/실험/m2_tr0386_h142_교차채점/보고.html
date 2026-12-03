@@ -1,0 +1,149 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0386_h142_교차채점</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0386_h142_교차채점</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 · 모델 — 진단 · 입력 어려움이면 입력 · 표현(라벨을 view 틀로 등) 쪽 · 덜 배움이면 학습 쪽(에폭마다 시점 새로 뽑기 — 데이터 규칙 사용자 확인) · 목표 시험지 값: 안 잼 (!)</p><h1>무작위 시점으로 120 에폭 배운 망을 고정 시점 검증으로 채점하면 고정 망만큼 맞히는가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 (나) — tr0385 맥락 없는 검토 권고 「더 싼 대안 — 가 120 망을 고정 시점 검증으로 채점」 · 무작위4 하락이 시험 입력(무작위 시점) 어려움인지 덜 배운 망인지 가름 · 사용자 「ㄱㄱ」(12-03)</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H142</td><td>무작위4 망의 낮은 검증은 시험 입력(무작위 시점)의 어려움이다 — 같은 망이 고정 시점 입력에선 고정 망만큼 맞힌다</td><td class="결과 보류">보류</td><td>잼.json — 가(무작위4 120) 망 × 무작위 검증 0.502 · × 고정 검증 0.6055(교차) · 나(고정4 120) 망 × 고정 0.6915 · × 무작위 0.0(반대 교차) → 되찾은몫 0.5462 · 지지 0.70 · 기각 0.30 사이 · 칸별 자리 되찾은몫 0.7656 · 숫자 0.465 · 가 망 교차 칸별 꼴 0.8555 방향 1.0 자리 0.815 숫자 0.655 · 표본 표 가 망 무작위 입력 × 고정 입력 둘 다 맞음 827 · 고정만 384 · 무작위만 177 · 둘 다 틀림 612</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 입력 어려움 — 시점 덮임 · view 틀 라벨 카드</li><li><b>만약</b> 기각<br><b>다음</b> 덜 배운 망 — 에폭마다 시점 새로 뽑기(데이터 규칙 사용자 확인 뒤)</li><li><b>만약</b> 보류<br><b>다음</b> 반대 교차 · 칸별 보고 다시</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: 무작위 시점으로 120 에폭 배운 망을 고정 시점 검증으로 채점하면 고정 망만큼 맞히는가?</p>
+<p><strong>답</strong>: 절반쯤이다. 같은 망이 고정 시점 입력이면 0.502 → 0.6055 로 오르지만 고정 망 0.6915 까지는 못 간다. 되찾은몫 0.5462 — 지지(≥ 0.70)도 기각(≤ 0.30)도 아니라 <strong>보류</strong>.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>tr0385 에서 무작위 시점 넷으로 120 에폭 배운 망(가)은 학습 0.85 인데 검증 0.502 에 머물렀고, 고정 시점 넷으로 배운 망(나)은 검증 0.6915 였다. 이 차이가 「무작위 시점 시험이 원래 어렵다」 때문인지 「무작위 망이 덜 배웠다」 때문인지 갈리지 않았다. 맥락 없는 검토가 권한 가장 싼 대안 — 학습 없이 가 망에 고정 시점 검증을 넣어 보기 — 를 돌렸다. 우리 목표는 view 모음 → 파츠별 CAD code 이고, 이 실험은 그중 디테일 층의 막힌 곳을 가르는 진단이다.</p>
+<h3>바꾼 것 하나</h3>
+<p>시험 입력만 바꿨다. 가 망에 무작위 시점 검증 대신 고정 시점 검증(방위 45 · 135 · 225 · 315 · 고도 25)을 넣었다. 망(tr0385 가 최고 에폭) · 검증 표본 2000 · 라벨 · 맞음 문턱은 tr0385 와 같다. 고정 넷은 무작위 생성기 범위(방위 0 ~ 360 · 고도 10 ~ 40) 안이다.</p>
+<h3>결과</h3>
+<p><img alt="무작위로 배운 망은 고정 시점에서 오르지만 고정 망까지는 못 간다 — 왼쪽 막대 둘의 높이 차와 오른쪽 자리 칸을 보라" src="결과_pc.png" /></p>
+<div class="표"><table>
+<thead>
+<tr>
+<th></th>
+<th>가 망 × 무작위</th>
+<th>가 망 × 고정(교차)</th>
+<th>나 망 × 고정</th>
+<th>나 망 × 무작위(반대 교차)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>표본 맞음</td>
+<td>0.502</td>
+<td>0.6055</td>
+<td>0.6915</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>꼴</td>
+<td>0.797</td>
+<td>0.8555</td>
+<td>0.8835</td>
+<td>0.2285</td>
+</tr>
+<tr>
+<td>방향</td>
+<td>0.971</td>
+<td>1.0</td>
+<td>1.0</td>
+<td>0.413</td>
+</tr>
+<tr>
+<td>자리</td>
+<td>0.6925</td>
+<td>0.815</td>
+<td>0.8525</td>
+<td>0.001</td>
+</tr>
+<tr>
+<td>숫자</td>
+<td>0.5985</td>
+<td>0.655</td>
+<td>0.72</td>
+<td>0.002</td>
+</tr>
+</tbody>
+</table></div>
+<p>되찾은몫 = (교차 − 0.502) ÷ (0.6915 − 0.502). 1 이면 고정 망만큼 맞힘, 0 이면 입력을 바꿔도 그대로. 이번 값은 0.5462. 칸별로 자리는 0.7656, 숫자는 0.465 를 되찾았다.</p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong></p>
+<ul>
+<li>두 망 자기 검증이 0.502 · 0.6915 로 재현됐다(assert). 네 칸 모두 같은 채점 · 같은 정답 2000 표본 · 같은 표본 순서.</li>
+<li>가 망 하나만 놓고 보면 고정 입력에서만 맞은 표본이 384, 무작위 입력에서만 맞은 표본이 177 이다. 입력을 바꾸면 맞는 표본이 실제로 늘어난다.</li>
+<li>오른 폭은 자리 칸이 가장 크고 숫자 칸은 작다(자리 0.6925 → 0.815 · 숫자 0.5985 → 0.655).</li>
+<li>고정 망은 무작위 입력에서 0.0 이다. 자리 0.001 · 숫자 0.002 — 고정 망의 0.6915 는 무작위 시점으로 옮겨 가지 않는다.</li>
+</ul>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>「자리는 시점 덮임 문제, 숫자는 망 쪽 한계」 로 보이지만 칸별 오름 폭만 봤을 뿐 원인은 안 쟀다.</li>
+<li>검토 짐작: 고정 망은 각도 입력이 늘 같아서 「칸 = 정해진 방위」 지름길로 자리를 읽는 것 같다. 그렇다면 0.6915 는 일반화 상한이 아니라 한 조합에 특화된 값이고, 되찾은몫 0.5462 를 「덜 배운 크기」 로 읽을 수 없다.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>고정 넷은 사방을 고르게 덮는 좋은 조합이다. 이득이 「덮임」 에서 왔는지 「고정 각도」 에서 왔는지 못 가른다.</li>
+<li>검토가 짚은 것: 두 입력에 담긴 정보 상한이 이미 다르다(tr0385 잼 · 고정 쪽이 더 높음).</li>
+<li>381 · 379 는 같은 렌더 묶음이 아니고, 씨 하나 · 망 하나씩이다. 최고 에폭은 무작위 검증으로 골랐다.</li>
+<li>조사 8d 예측은 기각 쪽(교차 0.49 ~ 0.56)이었는데 결과는 보류다. 두 후보 법칙(L-a · L-f)을 이 실험으로는 못 가른다.</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<p><strong>무작위로 배운 망은 고정 시점 입력이면 자리를 크게 되찾지만, 고정 망의 높은 점수는 무작위 시점에선 0.0 이라 둘을 같은 자로 비교할 수 없다.</strong></p>
+<ol>
+<li>가 망 무작위 검증 결과를 표본별 덮임 지표(방위 빈틈 · 분산)로 층을 나눈다 — 렌더 · 학습 없음.</li>
+<li>무작위 회전 + 고른 간격 검증 세트를 렌더해 가 망을 채점한다(추론만).</li>
+<li>둘 다 사용자 확인 뒤(검토 권고 · 결정 표 「보류: 반대 교차 · 칸별 보고 다시」).</li>
+</ol>
+<h2>검토</h2>
+<p>맥락 없는 서브 에이전트 검토(12-03 · 카드 · 잼.json · 판정.py · 교차.json · 교차채점.py · 만들기.log · 그림재기.json · tr0385 잼 · 카드를 읽음).</p>
+<ul>
+<li><strong>판정 계산 맞음:</strong> 되찾은몫 0.5462 · 자리 0.7656 · 숫자 0.465 다시 셈 일치 → 0.30 과 0.70 사이 → 보류. 네 칸 모두 같은 채점 함수 · 같은 정답 2000 · 같은 입력 채널 · 재현 assert(0.502 · 0.6915) 둘.</li>
+<li><strong>흠:</strong> 381 표본 순서는 각도가 넷 다 고정이라 각도로 확인 못 함(가정) — 나 × 고정 0.6915 재현 · 두 망이 고정 입력에서 함께 맞힌 표본이 많은 것이 간접 근거.</li>
+<li><strong>섞임(카드에 적음):</strong> 고정 넷은 생성기 범위 안이지만 90° 간격으로 덮임이 가장 좋은 쪽 뽑기 — 「덮임」 과 「무작위」 가 섞임.</li>
+<li><strong>카드가 못 본 섞임:</strong> 정보 상한이 이미 다름(가 0.8315 · 나 0.8545 · tr0385 잼) — 고정 입력은 담긴 정보가 더 많음 · 무작위 가 망도 시점은 표본마다 한 번 뽑아 고정(에폭마다 새로 뽑지 않음).</li>
+<li><strong>반대 교차 0.0 이 뜻하는 것(검토 짐작):</strong> 고정 망은 각도 입력이 상수라 각도를 쓰는 법을 안 배웠고 「칸 = 정해진 방위」 지름길로 자리를 읽는 것으로 보임 → 0.6915 는 「일반화 상한」 이 아니라 한 조합에 특화된 망의 값 → 되찾은몫 0.5462 를 「덜 배움의 크기」 로 읽을 수 없음 · 「누가 더 배웠나」 는 이 실험으로 못 가름.</li>
+<li><strong>잼 대 짐작:</strong> 가 망은 고정 입력에서 고정만 맞음 384 · 무작위만 맞음 177. 자리가 가장 많이 오름 · 숫자는 조금(잼). 「자리는 시점 덮임 문제 · 숫자는 망 쪽 한계」 는 짐작.</li>
+<li><strong>다음 대조 하나(검토 권고 · 가장 쌈):</strong> 가 망 무작위 검증 결과를 표본별 덮임 지표(방위 최대 빈틈 · 분산)로 층을 나눔 — 렌더 · 학습 없음 · 초 단위. 덮임이 고정에 가까운 표본에서 맞음이 고정 입력 쪽에 가까우면 이득은 덮임, 그대로면 고정 각도 쪽. 그 뒤 무작위 회전 + 90° 간격 검증 세트를 렌더해 가 망 채점(추론만).</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<ul>
+<li>배운 것(잼): 무작위로 배운 망은 고정 시점 입력이면 0.502 → 0.6055 로 오름 · 자리가 크게 오름. 고정으로 배운 망은 무작위 시점에서 0.0 — 고정 망의 높은 점수는 일반 능력이 아님.</li>
+<li>다음(사용자 확인 뒤): ① 덮임 지표로 층 나누기(초 단위) ② 무작위 회전 + 90° 간격 검증 렌더 · 가 망 채점.</li>
+</ul></main></body></html>
