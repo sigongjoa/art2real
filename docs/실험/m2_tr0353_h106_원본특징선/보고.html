@@ -1,0 +1,141 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0353_h106_원본특징선</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0353_h106_원본특징선</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 — 원본 입력에서 살림이 오르면 H102 ~ H104 를 같은 입력으로, 디테일 자리를 view 에서 찾는 판으로 넘김 · 목표 시험지 값: 안 잼 (!)</p><h1>tr0345 특징선 컷 규칙의 입력을 CoACD 영역 조각에서 원본 메시(영역 상자 + 여유 0.15L 로 자르고 같은 면 밀도)로 바꾸면, 영역 판(살림 2 / 9)보다 홈 · 슬롯을 더 살리는가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 — 외부평가 2 회차 「막힌 곳 = CoACD 영역」 시험 · H106 두 실험 가운데 하나</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H106</td><td>특징선 규칙이 영역 판에서 진 것은 CoACD 인공 경계 때문이라 원본 입력에서는 홈 · 슬롯을 상자 밖 영역에서도 가짜 적게 살린다</td><td class="결과 보류">보류</td><td>조작 확인 실패 → 무효(결과 전 정함) — 대상 칸 메시 끝 6 ≤ 8 은 통과 · 상자 안 열린 경계 18(영역 13 = 원본을 자른 메시가 이미 열림 · 대상 13-3 이 있는 영역 · 영역 19 = 같은 밀도 줄임 과정이 만든 것 · 결과 뒤 셈) · 새 살림 0 / 7 · 경계 깨끗한 6 칸 컷 0 / 6 · 가짜 12 는 이웃 쪽(떼면 0) · 무효를 빼고 숫자만: 살림 2 / 9(0-1 · 0-2 · 영역 판과 같음 · 상자 밖 영역 0) ≤ 3 / 9 → 기각 쪽 · 가짜 1 / 4(12 · 보수) · 8d 요청: 칸별 메시 끝 다수 다섯(2-1 · 3-3 · 4-2 · 7-2 · 13-3) 살림 0 / 5 · 8d 예측 보류</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 「H106 이김」 쪽(두 실험 함께) — H102 ~ H104 를 원본 입력(판 나)으로 차례로</li><li><b>만약</b> 기각<br><b>다음</b> 「H106 짐」 쪽(두 실험 함께) — 디테일 방법 실험 멈춤 · ① 원본 디테일 자리 삼각형 · 면 모양 진단 ② 합성 관문이 실제를 대표하는지 감사 ③ 정답 출처는 사용자 결정</li><li><b>만약</b> 약함<br><b>다음</b> 한쪽만 오름(8d 부분) — 오른 쪽 규칙만 원본 입력으로 이어 가고 다른 쪽은 ① 진단부터</li><li><b>만약</b> 보류<br><b>다음</b> 살림은 오르나 가짜가 많음 · 또는 조작 확인 무효 — 가짜 꼴 · 무효 까닭을 보고 감시 · 사용자 결정</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: tr0345 특징선 컷 규칙의 입력을 CoACD 영역 조각에서 원본 메시(영역 상자 + 0.15L 로 자르고 같은 면 밀도)로 바꾸면, 영역 판(살림 2 / 9)보다 홈 · 슬롯을 더 살리는가?</p>
+<p><strong>답</strong>: 조작 확인 가운데 「상자 안 열린 경계 0」 이 깨져 판정은 <strong>보류(무효)</strong> 입니다. 「메시 끝」 버림은 88 → 6 으로 줄었는데, 살림은 2 / 9(0-1 · 0-2)로 영역 판과 같고 <strong>새로 살린 몫은 0 / 7</strong>(0-1 · 0-2 는 영역 판에서도 살림 · 영역 0 의 같은 컷 둘이 두 칸에 함께 들어간 이중 셈)입니다. 경계가 깨끗한 비상자 6 칸만 보면 칸 안 컷이 0 / 6 입니다.</p>
+<p>제 실수: 처음에 「상자 안 열린 경계는 분모 항목 없는 영역」 이라고 썼는데, 영역 13 에는 대상 13-3 이 있습니다. 또 「조작과 무관」 도 틀렸습니다(tr0352 와 같음 · 19 는 줄이기 과정 · 13 은 원본이 열림). 고쳤습니다.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>tr0352 와 같은 가설(m2-H106)의 특징선 쪽입니다. 영역 판에서 대상 칸 후보가 「메시 끝」 · 「바깥 고리」 · 「작음」 으로 버려졌습니다.</p>
+<h3>바꾼 것 하나</h3>
+<p>입력 메시 = 영역 조각 → 원본 메시를 영역 상자 + 0.15L 로 자르고 조각과 같은 면 밀도로 줄인 것.</p>
+<h3>결과</h3>
+<p><img alt="대상 · 밖 항목마다 정답 | A | B(가림) — 0-1 · 0-2 만 이번 열에 사각 오목" src="결과_pc1.png" /></p>
+<div class="표"><table>
+<thead>
+<tr>
+<th></th>
+<th>이번(원본 입력)</th>
+<th>영역 판 tr0345</th>
+<th>문턱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>살림(대상 9)</td>
+<td>2 / 9(0-1 · 0-2)</td>
+<td>2 / 9(0-1 · 0-2)</td>
+<td>지지 ≥ 5 / 9 · 기각 ≤ 3 / 9</td>
+</tr>
+<tr>
+<td>상자 밖 영역 살림</td>
+<td>0</td>
+<td>0</td>
+<td>지지 ≥ 1</td>
+</tr>
+<tr>
+<td>가짜(컷 영역 분모 · 보수)</td>
+<td>1 / 4(12)</td>
+<td>1 / 3</td>
+<td>지지 ≤ 1 / 3</td>
+</tr>
+<tr>
+<td>대상 칸 메시 끝 버림</td>
+<td>6</td>
+<td>88</td>
+<td>조작 확인 ≤ 8 · 통과</td>
+</tr>
+<tr>
+<td>상자 안 열린 경계</td>
+<td>18(13 · 19)</td>
+<td>—</td>
+<td>0 이어야 · 실패</td>
+</tr>
+<tr>
+<td>칸별 메시 끝 다수 다섯(2-1 · 3-3 · 4-2 · 7-2 · 13-3) 살림</td>
+<td>0 / 5</td>
+<td>0 / 5</td>
+<td>8d 요청 · 판정 밖</td>
+</tr>
+</tbody>
+</table></div>
+<p><img alt="컷이 생긴 영역 — 12 는 이번에만 경사 판 끝 결손(한 눈 약함)" src="결과_pc2.png" /></p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong></p>
+<ul>
+<li>「메시 끝」 버림은 대상 칸에서 88 → 6 으로 줄었습니다. 다만 상자 안 경계가 0 인 16 · 18 에서도 메시 끝 버림이 4(16-6 에 1 · 18-3 에 3) 나와, 「메시 끝」 이 인공 경계만 가리키지는 않습니다(조작 확인 대리값의 한계).</li>
+<li>대상 칸 안 컷은 0-1 · 0-2 뿐이었습니다. 다른 칸의 버림 까닭(잼 앞단 확인): 16-6 작음 752 · 바깥 고리 79 / 18-3 바깥 고리 · 작음 / 7-2 평면 아님(RMS) 11 / 13 / 4-2 칸 안 후보 0 / 2-1 · 3-3 · 13-3 은 바깥 고리 · 작음 쪽.</li>
+<li>상자 안 열린 경계 18 은 tr0352 와 같은 자리(13 = 원본을 자른 메시가 이미 열림 · 대상 13-3 이 있는 영역 · 19 = 줄이기 과정).</li>
+<li>유일한 가짜 12 는 「이웃 영역 쪽」(0.0595)이었습니다. 결과 전 규칙대로 이웃 쪽을 따로 떼면 가짜 0 입니다.</li>
+</ul>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>칸 단위로도 경계가 살림을 막은 주 원인은 아니었던 것 같습니다(메시 끝 다수 다섯 칸이 경계를 떼자 다른 까닭으로 버려짐 · 위 확인 숫자).</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>결과 전 규칙대로 무효입니다(조작 확인 실패 자리 13 에 대상 13-3 이 있음 · 결과 뒤 기준은 안 바꿈).</li>
+<li>눈검토.json 에는 짝 풀이 결과만 있고 A/B 원답이 없습니다.</li>
+<li>가짜 12 는 두 눈이 갈려 보수 규칙으로 셌습니다.</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<p>보류(무효) · 새 살림 0 / 7 · 경계 깨끗한 6 칸에서 컷 0 / 6. 「경계 위치는 주 원인 아님」 까지만 씁니다. 디테일 방법을 멈추는 결정은 감시 · 사용자 칸.</p>
+<h3>결과 전 검토</h3>
+<p>tr0352 와 같은 13 개 지적 반영(1e804198) · 씨 353 · 고리 꼭짓점 기준 거름 · 조작몫은 상자 ± 0.02L 안 후보만.</p>
+<h2>검토</h2>
+<p>맥락 없는 서브 에이전트(결과 뒤):</p>
+<ol>
+<li>계산 · 판정식 「보류」 · 메시 끝 합 6 맞음. → 그대로.</li>
+<li>「분모 없는 영역」 틀림(13 에 13-3) · 「조작과 무관」 받쳐지지 않음. → 제 실수 · 고침.</li>
+<li>「작음 · 바깥 고리로 버려짐」 일부만 맞음(4-2 후보 0 · 7-2 RMS). → 잼 값으로 확인에 옮김.</li>
+<li>경계 0 인 칸에서도 메시 끝 4. → 대리값 한계로 적음.</li>
+<li>새 살림 0 / 7 · 0-1 · 0-2 이중 셈. → 답에 넣음.</li>
+<li>가짜 12 는 이웃 쪽 · 떼면 0. → 적음.</li>
+<li>「짐」 은 결정 칸에만 · 경계 깨끗한 6 칸 0 / 6 으로. → 고침.</li>
+<li>눈 원답 없음. → 한계.</li>
+</ol></main></body></html>

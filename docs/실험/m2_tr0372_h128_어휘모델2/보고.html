@@ -1,0 +1,85 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0372_h128_어휘모델2</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0372_h128_어휘모델2</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 · 모델 — 지지면 합성 분포 넓힘 · 몸통도 모델로 · 기각이면 합성 ↔ 실물 차이 진단 · 목표 시험지 값: 안 잼 (!)</p><h1>어휘 모델 처방을 고치면(보기마다 같은 CNN · 깊이 고역 칸 · 데이터 6.4 만) 학습관문을 넘고 실물 19 영역에서 몸통 위 장부 디테일을 살리는가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 (나) — 어휘 모델 2 판 · tr0371 학습관문 실패(재현 0.413) 고침 · 사용자 「ㄱㄱ」(12-01)</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H128</td><td>처방 2 판 어휘 모델은 학습관문을 넘고 실물 몸통 위에 장부 디테일을 더 살린다</td><td class="결과 기각">기각</td><td>잼.json — 학습관문 통과(합성 검증 재현 0.794 · 에폭 23) · 눈 관문 통과(일치 0.878 · 정답 0.98 · 상자 0.0) · 모델 0.082 · 몸통만 0.092 · 에이전트 0.276 · 더함 -0.010 · 차 -0.194 · 모델만 0 · 몸통만 1 · 결과 뒤 검토: 판정 바뀜 없음 · 범위는 이 구현 — 숫자 머리 3 · 4 번째 출력이 ReLU 에서 늘 0(내 버그 · 포켓 깊이 · 높이 등 0.005 로 잘림 · 205 개 중 100 개 안 보임) · 실물에서 개수 넘침(평균 10.8 · 6 영역 16 꽉) · 포켓 67 · 돔 60 쏠림 · 합성 검증에선 개수 정상 · 잼.json 「차」 키는 실제로 더함(이름 흠)</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 합성 분포 넓힘 · 몸통도 모델로</li><li><b>만약</b> 기각<br><b>다음</b> 합성 ↔ 실물 차이 진단(렌더 비교 · 몸통 꼴 · 디테일 크기 분포)</li><li><b>만약</b> 보류<br><b>다음</b> 영역 · 꼴별로</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p>처방 2 판 어휘 모델은 합성 학습관문을 넘었지만(재현 0.794) 실물 몸통 위에서는 장부 디테일을 하나도 더 살리지 못했다(더함 -0.010) — 판정 <strong>기각</strong>, 단 범위는 <strong>이 구현</strong>: 숫자 머리 버그(제 실수)와 합성 ↔ 실물 차이가 섞여 있다.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>tr0371 학습관문 실패(0.413) 고침 · 사용자 「ㄱㄱ」(12-01).</p>
+<h3>바꾼 것 하나</h3>
+<p>학습 처방 2 판 — 보기별 CNN · 보기 × 12² 토큰 · 깊이 고역 칸 · 데이터 6.4 만 · fp16 · 최고 에폭 저장.</p>
+<h3>결과</h3>
+<ul>
+<li>학습: 합성 검증(tr0371 과 같은 1,600) 재현 0.002 → 0.615(에폭 8) → 0.794(에폭 23) · 정밀 0.725 · 학습관문 통과.</li>
+<li>실물 19 영역: 모델이 붙인 디테일 205 개(평균 10.8 · 6 영역은 칸 16 꽉) · 포켓 67 · 돔 60.</li>
+<li>장부 98 살림(새 눈 둘 모두 「살았음」): 모델 0.082 · 몸통만 0.092 · 에이전트 0.276 · 모델만 0 · 몸통만 1(16-8 을 돔이 덮음).</li>
+<li>눈 관문 통과: 일치 0.878 · 정답 대조 0.98 · 상자 대조 0.0.</li>
+<li>판정: 더함 ≤ 0.01 → 기각.</li>
+</ul>
+<h3>왜 이렇게 나왔나</h3>
+<ul>
+<li>(잼 · 검토 · 제 실수) 숫자 머리 hq 의 3 · 4 번째 출력이 ReLU 에서 늘 0 — 포켓 깊이 · 카운터보어 깊이 · 슬롯 · 홈 깊이 · 보스 · 리브 높이가 바닥값 0.005 로 잘려 205 개 중 100 개가 사실상 안 보임. 학습관문 「맞힘」 은 꼴 · 방향 · 자리만 봐서 못 잡음.</li>
+<li>(잼) 같은 망이 합성 검증에선 개수 0 ~ 12 · 꼴 고르게 · 실물에서만 개수 넘침 · 돔 · 포켓 쏠림 — 입력 분포 밖.</li>
+<li>(잼 · 검토) 실물 입력은 잘린 면 뒷면(어두운 화소) 6.0 % 대 합성 0.6 % · 몸통이 원시 꼴이 아닌 잘린 조각.</li>
+<li>(짐작) 장부 디테일 다수가 어휘 9 꼴 밖(둥글림 · 링 턱) · 모델은 실물 메시를 보고 예측하나 붙이는 곳은 에이전트 몸통.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>숫자 머리 버그가 판정에 섞임 — 「처방 · 합성 학습 어휘 모델은 못 한다」 는 말 못 함.</li>
+<li>잼.json 「차」 키는 실제로 더함(어휘370 눈셈 빌림의 이름) · 진짜 차는 「차v1(판정 밖)」.</li>
+<li>실물 판정 전 싼 검사(실물 예측 개수 분포 · 숫자 칸 0 비율 · 입력 통계)를 안 함.</li>
+</ul>
+<h2>검토</h2>
+<p>결과 뒤 맥락 없는 서브 에이전트 하나가 카드 · 코드 · 잼 · 눈답 · 실물예측 · 망(CPU 추론)을 보고 여섯 물음에 답했다(결과뒤검토.json). 판정 바뀜 없음 · 범위를 이 구현으로 좁힘.</p>
+<h3>배운 것과 다음</h3>
+<p><strong>합성에서 0.79 를 맞혀도 실물에선 헛디테일만 붙는다 — 그리고 숫자 머리 버그를 관문이 못 잡았다.</strong></p>
+<ol>
+<li>버그 고침: 숫자 머리 ReLU → softplus(또는 시그모이드 × 최댓값) · 학습관문에 숫자 오차 조건.</li>
+<li>실물 사전 검사(판정 전 · 몇 초): 실물 예측 개수 · 꼴 분포 대 합성 · 입력 통계(뒷면 화소) · 모델 대 몸통 부피 차.</li>
+<li>합성 ↔ 실물 다리: 합성 몸통을 잘린 조각 · 실물 비슷한 몸통(에이전트 몸통 57 개)으로 · 잘린 면 뒷면 칠을 합성에도.</li>
+</ol>
+<p><img alt="결과" src="결과_pc.png" /></p></main></body></html>

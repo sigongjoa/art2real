@@ -1,0 +1,151 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0354_h110_같다자판정</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0354_h110_같다자판정</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 — 자 판정이 지지되면 장부 규칙판정 칸으로 채점 분모를 정하고 H111(자리 알려 준 대조)에 씀 · 아니면 항목 단위 자리 자(8d) · 목표 시험지 값: 안 잼 (!)</p><h1>장부 항목을 세 윤곽 차와 같다 자 그대로(영역 99 % 분위 · 위상) 으로 몸통 / 맞음 / 투머치로 가르면 빈 칸보다 디테일 칸을 맞음으로 가르고 크기 꼬리표와 맞는가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 — 사용자 「내가 왜 결정해야 하지? 평가를 해야지?」 · 디테일 정의를 사용자 결정 대신 자로 · H110 두 실험 가운데 하나(판 가)</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H110</td><td>세 윤곽 차와 같다 자 그대로(영역 99 % 분위 · 위상) 만으로 가른 몸통 / 맞음 / 투머치가 디테일을 잰다 — 빈 칸은 거의 맞음이 안 되고 크기 꼬리표와 맞는다</td><td class="결과 보류">보류</td><td>빈칸맞음 0.31(64/208) · 차 0.23 · 작투 0.43(6/14) · 중맞 0.45(5/11) → 지지 아님 · 기각 아님(빈칸 ≤ 0.4 · 작투 ≥ 0.4) · 예측(8d) 보류 맞음 · 까닭 셋 빗나감 · 영역 10 · 13 바탕 짓기 실패 빼도 보류(0.25 · 0.25 · 0.46 · 0.33) · 눈 일치 0.39(우연 수준 κ ≈ 0.04)</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 이 판 판정을 장부 규칙판정 칸 후보로(눈 일치 몫 높은 판) · H111 분모로</li><li><b>만약</b> 기각<br><b>다음</b> 이 판 자는 디테일 정의로 안 씀 · 두 판 다 지지 아니면 항목 단위 자리 자(8d)</li><li><b>만약</b> 보류<br><b>다음</b> 숫자 · 눈 일치를 감시 f3 · 8d 에 넘김 · 장부 안 씀</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: 디테일 항목을 사람이 고르는 대신, 자(같다 자 · 세 윤곽 바탕과의 거리)로 몸통 / 맞음 / 투머치로 가를 수 있는가?</p>
+<p><strong>답</strong>: 아직은 못 가른다. 같다 자 그대로(가)는 <strong>보류</strong>, 칸 단위(나)는 <strong>기각</strong>이다. 두 판 모두 맥락 없는 두 눈과의 일치가 우연 수준(0.39 · 0.45)이다.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>사용자가 「내가 왜 결정해야 하지? 평가를 해야지?」 라고 물었다. 디테일 정의 12 물음을 답을 기다리지 않고 재기로 바꿨다(평가안 d30b84fd). 사용자가 이미 정한 기준(같다 자 5 % · 몸통 = 세 윤곽 교차 · 10-07 크기 셋)만 썼다. 우리 목표는 원본 3D → CAD 코드 정답을 만드는 일이고, 무엇을 디테일로 셀지가 채점 분모를 정한다.</p>
+<h3>바꾼 것 하나</h3>
+<p>「사람이 고른다」 를 「자가 고른다」 로 바꿨다. 자는 둘이다. (가)는 같다 자 그대로라 영역 전체 99 % 분위를 쓰고, (나)는 그 칸 안만의 99 % 분위를 쓴다. 나머지는 같다. 판정 순서는 뚫린 구멍(위상)이면 맞음, 바탕과 거의 같으면(≤ 0.005) 몸통, 거리 &gt; 0.05 면 맞음, 그 밖은 투머치다.</p>
+<h3>결과</h3>
+<p><img alt="가는 보류 · 나는 기각 · 빨강은 자가 눈과 다르게 가른 항목" src="결과_pc1.png" /></p>
+<p>그림 아래 여섯은 눈과 자가 갈린 예다. 8-2(작은 노치)는 눈이 「바탕에도 있음」 이라 했는데 자는 투머치라 했다. 6-1(톱니 여섯)은 눈이 「빠지면 다른 부품」 이라 했는데 (가)는 투머치라 했다.</p>
+<div class="표"><table>
+<thead>
+<tr>
+<th></th>
+<th>(가) 같다 자</th>
+<th>(나) 칸 단위</th>
+<th>지지 문턱</th>
+<th>넘었나</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>빈 칸 「맞음」 몫</td>
+<td>0.31</td>
+<td>0.56</td>
+<td>≤ 0.2</td>
+<td>둘 다 아니오</td>
+</tr>
+<tr>
+<td>항목 맞음 − 빈 칸 맞음</td>
+<td>0.23</td>
+<td>0.22</td>
+<td>&gt; 0.3</td>
+<td>둘 다 아니오</td>
+</tr>
+<tr>
+<td>아주 작음 → 투머치</td>
+<td>0.43</td>
+<td>0.43</td>
+<td>≥ 0.6</td>
+<td>아니오</td>
+</tr>
+<tr>
+<td>중간 → 맞음 · 몸통</td>
+<td>0.45</td>
+<td>0.91</td>
+<td>≥ 0.6</td>
+<td>나만</td>
+</tr>
+<tr>
+<td>눈 일치(판정 밖)</td>
+<td>0.39</td>
+<td>0.45</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>「빈 칸」 은 장부 항목이 없는 칸이다. 디테일이 없어야 할 칸에서도 자가 「맞음」 을 내면 디테일이 아닌 것을 재는 셈이다. 분모는 장부 98 항목(바탕 있는 19 영역)에서 한 칸에 항목이 여럿인 39 를 뺀 59, 빈 칸은 208 이다.</p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong></p>
+<ul>
+<li>바탕 자체가 정답과 멀다. 원본 닫힌 메시로 다시 재도 윤곽 바탕이 같다 5 % 를 넘는 영역은 영역 8 하나뿐이다(진단_몸통같다). 그래서 디테일이 없는 칸도 거리가 크다.</li>
+<li>두 영역은 바탕 짓기 자체가 실패했다(영역 10 은 0.04 크기 상자 하나 · 13 은 일부). 좌표 버그는 아니다(나머지 17 영역 상자 IoU 0.88 ~ 0.997). 두 영역을 빼도 판정은 그대로다.</li>
+<li>눈은 몸통 22 개를 골랐는데 자는 2 개만 몸통이라 했다(98 전부 기준).</li>
+<li>결과 뒤 검토가 우연 일치를 셈했다. κ 는 약 0.04 · 0.06 으로, 사실상 우연 수준이다.</li>
+</ul>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>칸(그림의 1/9)이 항목보다 훨씬 커서, 99 % 분위가 항목이 아니라 칸 안에서 가장 나쁜 곳을 집는다. 빈 칸에 장부에 없는 디테일이 있을 가능성은 가르지 못했다. 빈 칸은 눈 심판을 받지 않았다.</li>
+<li>몸통 문턱 0.005 는 축에 나란한 합성 셋에서 쟀다. 실제 곡면 바탕의 오차는 그보다 크다. 다만 눈-몸통 항목의 다수는 칸 거리가 0.05 ~ 0.20 이라, 문턱보다 칸 크기 · 위상 오탐이 더 큰 원인으로 보인다.</li>
+<li>8d 의 처음 짐작(「영역 전체가 같다 자를 못 넘어서 빈 칸도 맞음」)은 기전이 틀렸다. (가)는 칸 밖 거리를 0 으로 둔다. 그래서 칸 안의 국소 바탕 어긋남이 길이다.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>분모가 작다(아주 작음 14 · 중간 11). (가)는 아주 작음 1 개와 중간 1 개만 뒤집혀도 기각이다.</li>
+<li>(가)는 칸 받침이 영역의 1 % 보다 작으면 위상이 아닌 한 맞음이 될 수 없다(설계대로).</li>
+<li>위상은 축에 나란한 구멍만 본다. 열린 조각의 빈틈이 구멍으로 잡힐 수 있다.</li>
+<li>눈 심판은 dpi 70 회색 확대 그림이다. 둘이 갈린 14 개는 뺐다.</li>
+<li>결과 전에 얼린 장부 규칙 둘이 어긋났다. 정할것은 「눈 일치 높은 판을 씀 · 둘 다 기각이면 안 씀」 이라 (나)를 쓰게 되고, 카드는 「기각 · 보류면 안 씀」 이다. <strong>H110 규칙판정은 장부에 쓰지 않음 — f3 결정</strong>. 까닭은 눈 일치가 둘 다 0.5 아래라 규칙을 대신할 만큼 높지 않고, (나)는 기각이라서다.</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<p><strong>지금 몸통 바탕 위에서는 「바탕과의 거리」 로 디테일을 잴 수 없다 — 바탕이 먼저 같다 자를 못 넘는다.</strong></p>
+<ol>
+<li>f3 순서: 평가안 B(H112 · tr0356) — 정답 만드는 길별(윤곽 바탕 · S6 · CADFit)로 몸통 + 디테일 통째 같다 5 % 통과 수를 먼저 잰다.</li>
+<li>두 눈 판정(84 / 98 같음)을 장부 후보로 남길지는 B 뒤에 f3 가 다시 본다.</li>
+<li>둘 다 지지가 아니니, 디테일 자는 항목 단위 자리(점 · 마스크) 자로 간다(8d 가 법칙 · 후보 준비).</li>
+</ol>
+<h3>결과 전 검토</h3>
+<p>맥락 없는 서브 에이전트가 결과 전에 코드를 읽었다. 짚은 것 가운데 셋을 돌리기 전에 고쳤다(정할것.md 덧붙임 1).</p>
+<ul>
+<li>위상이 가림 없는 축선이라 빈 칸까지 켜지던 것을, 보이는 구멍 벽 점 ≥ 10 으로 바꿨다.</li>
+<li>보이는 점 0 이 몸통으로 가던 것을, 점 &lt; 100 이면 「점 부족」 으로 바꿨다.</li>
+<li>관문을 넓혔다. 긴 축 구멍, 앞 · 뒤 두 보기, 실제 경로 자기 대조를 넣었다.</li>
+</ul>
+<h2>검토</h2>
+<ul>
+<li>결과 뒤 검토(맥락 없는 서브 에이전트)는 판정을 직접 셈해 확인했다(가 보류 · 나 기각 · 예측과 같음).</li>
+<li>받치는 말은 「눈과 안 맞는다」(κ 약 0.05) 하나다.</li>
+<li>일부만 받치는 말이 둘이다. 「자가 바탕 어긋남을 잰다」 의 정확한 말은 「항목이 아니라 칸 안의 아무 차이를 잰다」 이다. 「몸통 문턱이 작다」 는 칸 크기 · 위상 오탐이 더 크다.</li>
+<li>받치지 않는 말은 「(나)가 중간을 잘 가른다」 이다. 0.91 은 (나)가 뭐든 맞음이라 하는 데서 나온 값이다.</li>
+<li>예측(8d) 맞힘: (가) 보류 · (나) 기각은 맞혔다. (가)의 까닭(빈 칸 ≈ 0 · 아주 작음 투머치 ≥ 0.6 · 맞음 &lt; 15 %)은 셋 다 빗나갔다.</li>
+</ul></main></body></html>

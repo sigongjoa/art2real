@@ -1,0 +1,156 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0330_h083_디테일층고침</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0330_h083_디테일층고침</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 — 오라클 디테일 층이 빔을 줄이면 디테일 자리를 view 에서 찾는 판으로 넘김(정답 대신 입력에서) · 목표 시험지 값: 안 잼 (!)</p><h1>디테일 층을 평면성 쪼개기 · 두께 묶기 · 층마다 되돌리기로 고치면 맞던 점을 안 묻고 빔이 주는 영역이 6 중 4 이상인가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 고친 판(L74 · tr0329 검토 고칠 것 다섯 · 6 영역)</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H83</td><td>평면 조각마다 두께 안에서 층을 붙이고 나빠지는 층을 되돌리면 맞던 점을 묻지 않고 빔이 준다</td><td class="결과 지지">지지</td><td>판정식 그대로 숫자 지지 · 눈 기각. 빔 0.005L 케이지 → 디테일(묻힘): 0 0.1696 → 0.1304(0.0002) · 4 0.1266 → 0.0322(0.0013) · 5 0.5518 → 0.4620(0.0141) · 12 0.5341 → 0.3661(0.0059) · 20 받은 층 0 / 36 → 0.1511 그대로 · 37 0.1925 → 0.1458(0.0004) · 통과 5 / 6 = 0.8333 · 관문 도장 카드커밋 e30eea50 · 검토 잼(결과 뒤): τ 0.005L = 그림 1.1 ~ 1.5 화소 · 받은 층 높이 중앙 1.6 ~ 4.4 화소 · 케이지 대비 바뀐 화소 0 1.5 / 2.5 % · 4 6.4 / 8.5 % · 5 14.7 / 7.1 % · 12 15.1 / 21.2 % · 20 0 % · 37 7.5 / 1.2 %</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 디테일 자리를 view 에서 찾는 판 · 스케치 꼴(볼록 껍질 → 오목 다각형 · 굽은 홈) 다음 카드</li><li><b>만약</b> 기각<br><b>다음</b> 빔 자리 스케치 디테일로는 빔이 안 줆 — 다각형 · 깊이 맞춤 쪽 원인 확인(합성 시험이 통과했는데 실제에서 안 되는 까닭)</li><li><b>만약</b> 약함<br><b>다음</b> 섞임 — 영역별 숫자 · 그림을 그대로 적고 사용자 눈으로</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: tr0329 디테일 층을 평면성 쪼개기 · 두께 묶기 · 층마다 되돌리기로 고치면, 맞던 점을 묻지 않고 빔이 줄어드는 영역이 6 가운데 4 이상인가?</p>
+<p><strong>답</strong>: 숫자로는 6 가운데 5 영역이 통과해 규칙상 지지입니다. 하지만 사용자는 「아까랑 똑같은 사진 보내주면 어쩌자는거지?」 라고 봤습니다. 디테일 층 결과가 케이지와 눈으로 거의 구분되지 않습니다. 그래서 카드에는 판정식 그대로 <strong>숫자 지지</strong>, 사용자 판정 칸에 <strong>눈 기각</strong>을 적습니다.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>tr0329 는 얇은 껍질 · 휜 덩어리에서 볼록 껍질 층이 판 조각 더미가 되어 기각됐습니다(사용자 「빨간데 많잖아? 안 쓸만하지」). 맥락 없는 검토가 고칠 것 다섯을 냈고, 그대로 고쳐 같은 6 영역에서 다시 봤습니다. 우리 목표는 view 모음 → 파츠별 CAD code 입니다.</p>
+<h3>바꾼 것 하나</h3>
+<p>디테일 층 짓는 법만 바꿨습니다. 케이지 면이 평평하지 않거나 점이 볼록 껍질을 반도 못 채우면 덩어리를 쪼갰습니다. 깊이 · 높이는 그 자리 케이지 두께의 반까지로 묶었습니다. 층을 하나 붙일 때마다 짓기용 점(채점 점과 다른 씨)으로 재서, 나빠지면 되돌렸습니다. 정답 · 자 · 케이지 · 영역은 tr0329 와 같습니다.</p>
+<h3>결과</h3>
+<p><img alt="숫자는 줄었는데 그림은 케이지와 거의 같음" src="결과_pc2.png" /></p>
+<p>셋째 열(케이지 + 디테일)과 둘째 열(케이지)을 견줘 보세요. 판 조각 더미는 없어졌지만, 둘이 거의 같아 보입니다.</p>
+<div class="표"><table>
+<thead>
+<tr>
+<th>영역</th>
+<th>케이지 빔</th>
+<th>디테일 빔</th>
+<th>맞던 점 묻힘</th>
+<th>통과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 크리퍼</td>
+<td>0.17</td>
+<td>0.13</td>
+<td>0.00</td>
+<td>예</td>
+</tr>
+<tr>
+<td>4</td>
+<td>0.13</td>
+<td>0.03</td>
+<td>0.00</td>
+<td>예</td>
+</tr>
+<tr>
+<td>5</td>
+<td>0.55</td>
+<td>0.46</td>
+<td>0.01</td>
+<td>예</td>
+</tr>
+<tr>
+<td>12 키캡</td>
+<td>0.53</td>
+<td>0.37</td>
+<td>0.01</td>
+<td>예</td>
+</tr>
+<tr>
+<td>20 파이리 머리</td>
+<td>0.15</td>
+<td>0.15</td>
+<td>—</td>
+<td>아니오(받은 층 0)</td>
+</tr>
+<tr>
+<td>37 헬멧</td>
+<td>0.19</td>
+<td>0.15</td>
+<td>0.00</td>
+<td>예</td>
+</tr>
+</tbody>
+</table></div>
+<p>빔 몫은 정답 표면 가운데 맞춘 쪽에서 0.005L 넘게 떨어진 몫이고, 작을수록 좋습니다. 묻힘은 케이지에서 맞던 정답 점이 디테일 뒤 멀어진 몫입니다.</p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong></p>
+<ul>
+<li>되돌리기 덕분에 tr0329 의 실패(37 빔 0.19 → 0.86 · 맞던 점 29 % 묻힘)는 다시 나오지 않았습니다. 묻힘은 모두 0.02 아래입니다.</li>
+<li>
+<p>20 은 시도한 층 36 개가 모두 되돌려져 눈이 생기지 않았습니다.</p>
+</li>
+<li>
+<p>숫자와 눈이 갈린 주된 까닭은 크기입니다(맥락 없는 검토가 잼). 문턱 0.005L 이 그림에서 화소 한두 개라, 자는 화소 하나 거리 차도 셉니다. 붙은 층은 높이가 화소 두셋이라 회색 음영만 조금 바뀝니다.</p>
+</li>
+<li>빔 줄어듦은 짓기 점 되돌리기로 정해진 것입니다(결과 전에 적은 한계 · 코드로 확인). 그림에는 케이지 대비 차이만 칠한 칸이 없었습니다.</li>
+</ul>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>사용자의 「아까」 가 tr0329 그림이라면, 같은 꼴의 판이 다시 나온 것 자체를 짚었을 수도 있습니다.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>6 영역 · 한 번 돌림 · 정답을 보고 놓는 오라클입니다. 통과 몫 0.83 의 영역째 부트스트랩 95 % 구간은 [0.50, 1.00] 입니다.</li>
+<li>자가 시험의 얇은 돔 띠 홈은 조금만 줄었습니다(시험출력.txt). 고리 꼴 디테일은 이 꼴로 거의 못 담습니다(결과 전 덧붙임 1).</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<p><strong>빔 몫이 줄어도 사람 눈에 디테일이 보이지 않으면 쓸 수 없습니다. 이번 판에서 자와 눈이 갈렸습니다.</strong></p>
+<ol>
+<li>오라클 「빔 자리에 층 붙이기」 방향은 여기서 멈춥니다.</li>
+<li>다음은 조사 10(사람이 CAD 에서 디테일을 만드는 순서)이 끝난 뒤 정합니다. 그때까지 아무것도 띄우지 않습니다.</li>
+</ol>
+<h2>검토 (11-28 맥락 없는 서브 에이전트 · 카드 · 정할것 · 코드 · 시험출력 · 잼 · 그림 · out/ 중간 파일만 봄 · 물음 하나: 숫자 지지와 눈 기각이 왜 갈렸나)</h2>
+<ul>
+<li>잼(코드): <code>짓기()</code> 는 짓기 점(씨 5) 빔이 줄 때만 층을 받음 · 채점은 같은 정답 · 같은 τ 에서 씨만 다름 → 빔 감소는 거의 학습 표본 위 값 · 대조는 빔을 못 줄여 숫자가 쓸모없지는 않지만 「눈에 보임」 은 말하지 않음.</li>
+<li>잼(놓음_NNN.json · 그림과 같은 렌더러 n 220): 화소 하나 = 0.0033 ~ 0.0044L → τ 0.005L = 1.1 ~ 1.5 화소. 받은 층(자름) · 스케치 폭 중앙(화소) · 보이는 높이 중앙(L · 화소) · 케이지 대비 바뀐 화소(앞 / 뒤): 0 18(5) · 19 · 0.009 · 2.8 · 1.5 % / 2.5 % / 4 43(10) · 25 · 0.012 · 3.0 · 6.4 % / 8.5 % / 5 41(22) · 25 · 0.019 · 4.4 · 14.7 % / 7.1 % / 12 65(20) · 19 · 0.014 · 3.3 · 15.1 % / 21.2 % / 20 0 · 0 % / 37 20(7) · 24 · 0.007 · 1.6 · 7.5 % / 1.2 %.</li>
+<li>잼(그림 코드): 열은 정답 | 케이지 | 케이지 + 디테일 | 대조 뿐 · 차이 칸 없음 · 4 · 5 · 12 는 바뀐 화소 6 ~ 21 % 라 차이 칸이 있었으면 보였을 것.</li>
+<li>짐작: 「아까」 가 tr0329 그림일 수 있음 · 빔 빨강 줄도 τ ≈ 1 화소라 빨강 줄어듦이 작게만 보였을 것.</li>
+<li>소견: 규칙에 「화면에 보이는 크기」 조건이 없었음 — τ 를 화소보다 크게 두거나 바뀐 화소 몫을 함께 문턱으로 두어야 판정이 질 수 있었음.</li>
+</ul>
+<h2>제 실수</h2>
+<ul>
+<li><strong>결과 전에 「빔 줄어듦은 구성상」 이라고 적어 놓고도, 판정 규칙의 주 조건을 빔 줄어듦으로 둔 채 돌렸습니다.</strong> 그래서 숫자 판정이 눈과 다른 쪽(지지)으로 나왔습니다. 눈에 보이는 변화를 재는 조건(예: 선 렌더 차 · 사람 쌍 판정)이 판정에 없었습니다.</li>
+<li>그림을 tr0329 와 같은 꼴로만 냈습니다. 케이지와 디테일 층의 차이만 칠한 칸이 없어, 사용자가 「아까랑 똑같은 사진」 으로 봤습니다.</li>
+</ul>
+<h2>숫자 출처</h2>
+<p>잼.json(관문 도장 카드 커밋 e30eea50 · 잼_0_20 · 잼_4_37 · 잼_5_12 를 합침) · 커밋 dd1c4dad(숫자) · b9c253f7(그림) · e65e46cb(자가 시험 · 덧붙임 1).</p></main></body></html>

@@ -1,0 +1,134 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>m2-tr0365 관통구멍(H120) — 보고</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+main{display:block;max-width:820px;padding:28px 16px 64px}main>*{grid-column:auto}header{position:static;margin:0 0 18px}main img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}main table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}main td,main th{border:1px solid var(--rule);padding:6px 10px}</style></head><body><main><header><h1>m2-tr0365 관통구멍(H120) — 보고</h1></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: 치수 표에 축별 관통 구멍 수와 구멍 지름 · 자리를 더하면, 새로 설계 + 차이 표 한 바퀴의 같다 자 v2 통과가 H119 보다 뚜렷이 느는가?</p>
+<p><strong>답</strong>: <strong>기각</strong>이다. 한 바퀴 뒤 통과 7/19(0 · 1 · 3 · 4 · 7 · 9 · 14)로 H119 6 보다 +1, H119 통과였던 16 이 떨어졌다. 기각 문턱(≤ 7) 위 끝의 약한 기각이다 — 영역 2(99 % 0.0452 · 위상만 짐) 하나만 넘었어도 8 로 보류였다. 판정은 영역 8 하나로 갈리지 않았다(8 이 넘어도 8 → 보류).</p>
+<h3>왜 이 실험을 했나</h3>
+<p>H119 는 한 영역 차이로 보류였고, 그 영역 8 은 거리는 넘고 구멍 수로만 졌다. 치수 표가 단면 구멍 수와 가장 큰 구멍 하나만 주어 축 관통 구멍 수를 알려 주지 못한 탓으로 보였다. 메인이 관통 구멍 항목 하나만 더하기로 정했다.</p>
+<h3>바꾼 것 하나</h3>
+<p>치수 표에 축별 「관통 구멍 수」 + 큰 구멍 둘까지 「[지름, 가운데 두 좌표]」. 셈은 채점 코드와 따로 짰다(관통.py · 다섯 높이 단면의 안쪽 고리가 끝에서 끝까지 이어지면 관통). 절차는 H119 와 같다(새 첫 판 19 + 차이 표 한 바퀴 19).</p>
+<h3>결과</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>H119(대조)</th>
+<th>H120 첫 판</th>
+<th>H120 한 바퀴</th>
+<th>지지</th>
+<th>기각</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>통과 / 19</td>
+<td>6</td>
+<td>2</td>
+<td>7</td>
+<td>≥ 9 ∧ 떨어진 ≤ 2</td>
+<td>≤ 7</td>
+</tr>
+<tr>
+<td>위상 통과</td>
+<td>14</td>
+<td>14</td>
+<td>15</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>거리 통과(99 ≤ 0.05)</td>
+<td>7</td>
+<td>3</td>
+<td>8</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>99 가운데</td>
+<td>0.0653</td>
+<td>0.1055</td>
+<td>0.0559</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>늘음 0.0526(+1) · 떨어짐 0.0526(16 · 99 0.0376 → 0.0559). 새로 넘은 4 · 9(9 는 준 구멍 지름 0.065 · 자리를 그대로 뚫음).</p>
+<p>관문: 관통.py 는 채점 코드를 import 하지 않음 · 합성 8/8 · 치수 숫자 30 ~ 37/영역 · 정답에 치수2 다시 돌리면 차이 0 · 입력 셈 대 자 v2 정답 위상 어긋남 2 · 11 · 18 을 결과 전에 얼림.</p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong> (결과 뒤 맥락 없는 검토 · 결과뒤검토.json)</p>
+<ul>
+<li>관통 구멍 항목은 실제로 쓰였다. 설계 출력에 관통.py 를 다시 돌리면 준 수와 같은 영역이 한 바퀴 뒤 18/19(첫 판 16/19). 반대로 간 곳은 11 하나다(준 0 · 지음 1 — 결과 전 얼린 어긋남 영역이고, 자 v2 는 정답을 1 로 센다).</li>
+<li>그러나 입력 셈(단면 관통)과 자 v2 의 위상 셈이 정답 2 · 11 · 18 과 설계 8 · 38 에서 서로 다르다. 그래서 준 수를 다 따라도 위상 통과가 보장되지 않는 처치였다. 38 은 몸 셋 사이에 반지름 0.009 ~ 0.016 의 가는 틈이 위에서 아래까지 뚫려 있어 자 v2 는 z 구멍 11(교집합 기준 9), 관통.py 는 넓이 문턱 · 다섯 높이 조건으로 0 이다(입력 셈이 작은 틈을 안 봄 · 닫힌 빈칸을 센 것 아님).</li>
+<li>새는 길 없음 · 자기 렌더 모두 ≤ 2 · 자기 재기 맞춤 17/19(H119 와 같음).</li>
+</ul>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>첫 판 2/19 대 H119 첫 판 4/19 의 차, 그리고 H119 +2 · H120 +1 이 설계자 흔들림 안인지는 모른다 → 진단_설계흔들림(같은 입력 · 절차 3 번 더)이 답한다.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>문턱 위 끝 · 분모 19 · 설계자 한 모델 · 한 번.</li>
+<li>첫 판을 새로 지어 설계자 흔들림이 섞였다.</li>
+<li>구멍 수는 자 위상 칸과 같은 정보다. 사람이 재는 값이라 넣었고, 거리 통과(7 → 8)도 같이 늘었는지 따로 적었다.</li>
+</ul>
+<h2>검토</h2>
+<p>결과 뒤 맥락 없는 서브 에이전트 하나가 카드 · 코드 · 잼 · 두 설계자 폴더를 보고 일곱 물음에 답했다(결과뒤검토.json). 판정 바뀜 없음.</p>
+<ol>
+<li>문턱 끝 약한 기각(2 하나면 보류 · 3 은 0.0498 로 겨우 넘음). 2. 관통 항목 쓰임 18/19 · 입력 셈 대 자 v2 어긋남으로 보장 안 됨. 3. 새는 길 없음 · 렌더 ≤ 2 · 자기 재기 17/19. 4. 첫 판 2 대 4 는 흔들림과 못 가름. 5. 그 밖 없음. 6. H119 위상 14 · 거리 7. 7. 준 수대로 18/19 · 반대 11.</li>
+</ol>
+<h3>배운 것과 다음</h3>
+<p><strong>관통 구멍 수를 줘도 통과는 +1 에 그친다 — 설계자는 준 수를 따랐지만, 입력 셈과 자의 위상 셈이 가는 틈 · 어긋남 영역에서 달라 위상 통과로 바로 이어지지 않았다.</strong></p>
+<ol>
+<li>먼저 진단_설계흔들림: H119 +2 · H120 +1 이 흔들림 안인지(메인 결정 · 진행 중).</li>
+<li>앞으로 문턱 = max(3, 흔들림 범위 + 1)(8d · 메인).</li>
+<li>법칙은 8d 가 흔들림 진단을 본 뒤 H119 · H120 을 함께.</li>
+</ol>
+<p><img alt="결과" src="결과_pc.png" /></p></main></body></html>

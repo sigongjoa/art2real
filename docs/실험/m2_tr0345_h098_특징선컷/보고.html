@@ -1,0 +1,204 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실험 m2_tr0345_h098_특징선컷</title><style>
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap");
+:root{--paper:#f6f4ef;--sheet:#fffdf8;--ink:#1d2129;--muted:#585e68;--rule:#dcd7cc;--soft:#ece8de;--pass:#1f7a3e;--pass-bg:#e3f1e6;--fail:#b3261e;--fail-bg:#f7e2de;--tool:#8a5f00;--tool-bg:#f6ecd4;--line1:#2d5fa8;--line2:#c0661b}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Pretendard Variable",Pretendard,"Malgun Gothic",system-ui,sans-serif;font-variant-numeric:tabular-nums;word-break:keep-all}
+::selection{background:#1d2129;color:#fffdf8}
+a{color:var(--line1);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--line1);outline-offset:2px;border-radius:2px}
+main{max-width:1040px;margin:0 auto;padding:56px 32px 96px}
+header{padding-bottom:28px;border-bottom:1px solid var(--rule);margin-bottom:8px}
+h1{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;letter-spacing:-.025em;margin:0 0 10px;font-weight:800;text-wrap:balance}
+.lead{font-size:1.15rem;color:var(--muted);margin:0 0 22px;max-width:62ch;text-wrap:pretty}
+.판정{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:1.05rem;padding:7px 14px 7px 11px;border-radius:999px}
+.판정 svg{width:18px;height:18px}.통과{color:var(--pass);background:var(--pass-bg)}.실패{color:var(--fail);background:var(--fail-bg)}.탐색{color:var(--tool);background:var(--tool-bg)}
+dl.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 28px;margin:26px 0 0}
+dl.meta div{min-width:0}dl.meta dt{font-size:.82rem;color:var(--muted)}dl.meta dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+h2{font-size:1.35rem;letter-spacing:-.015em;margin:56px 0 14px;font-weight:750}
+h3{font-size:1.02rem;margin:30px 0 8px;font-weight:700}
+p,li{max-width:72ch}
+.표{overflow-x:auto;margin:6px 0 4px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{padding:9px 14px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--soft)}
+th:first-child,td:first-child{text-align:left}tr:last-child td{border-bottom:0}
+thead th{font-size:.8rem;font-weight:600;color:var(--muted);background:var(--paper);border-bottom:1px solid var(--rule)}
+td.결과{text-align:center}td.결과 span{display:inline-flex;width:24px;height:24px;border-radius:50%;align-items:center;justify-content:center}td.결과 svg{width:15px;height:15px}
+td.결과 .o{color:var(--pass);background:var(--pass-bg)}td.결과 .x{color:var(--fail);background:var(--fail-bg)}
+.차{color:var(--muted);font-size:.88rem}
+.주석{font-size:.88rem;color:var(--muted);margin:8px 2px 0}.주석 code{overflow-wrap:anywhere}
+.줄글{display:flex;flex-wrap:wrap;gap:6px 26px;margin:4px 0}.줄글 b{font-weight:700}.줄글 span{color:var(--muted)}
+figure{margin:18px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;background:#fff}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+.곡선{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:14px 12px 6px}
+.곡선 svg{display:block;width:100%;height:auto}.곡선 text{font:15px "Pretendard Variable",Pretendard,sans-serif;fill:var(--muted)}
+.사람{background:var(--sheet);border:1px solid var(--rule);border-radius:10px;padding:6px 22px}
+.사람 ul{padding-left:1.1em}.사람 li{margin:8px 0}.비어{color:var(--muted);font-style:italic;padding:12px 0}
+code,pre{font-family:"JetBrains Mono",D2Coding,Consolas,monospace;font-size:.86rem}
+pre{background:#1d2129;color:#f3efe6;padding:16px 18px;border-radius:10px;overflow-x:auto;line-height:1.55}
+td.열{background:color-mix(in oklab,var(--line1) calc(var(--v)*1%),var(--sheet))}td.열.진{color:#fff}
+main{max-width:1240px;display:grid;grid-template-columns:300px minmax(0,1fr);column-gap:48px;align-items:start}
+main>*{grid-column:2}header{grid-column:1;grid-row:1/200;position:sticky;top:28px;border:1px solid var(--rule);border-radius:14px;background:var(--sheet);padding:24px 22px;margin:0}
+header h1{font-size:1.32rem;line-height:1.4;letter-spacing:-.01em;font-weight:750;margin-bottom:16px}header .lead{font-size:1rem}dl.meta{grid-template-columns:1fr 1fr;gap:12px 16px}main>h2:first-of-type{margin-top:0}
+@media (max-width:900px){main{display:block}header{position:static;margin-bottom:8px}main>h2:first-of-type{margin-top:44px}}
+nav.뒤{margin:0 0 14px}nav.뒤 a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.9rem;color:var(--muted);text-decoration:none}nav.뒤 a:hover{color:var(--ink)}nav.뒤 svg{width:16px;height:16px}
+td.왼{text-align:left;white-space:normal}tr.깊2 td:first-child{padding-left:30px;color:var(--muted)}.흐름{max-width:72ch}ul.목표 li{max-width:72ch;margin:6px 0}ul.고리{list-style:none;padding:0;margin:0;display:grid;gap:8px}ul.고리 li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;padding:10px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--sheet)}ul.고리 li span{font-weight:700}ul.고리 a{overflow-wrap:anywhere}ul.고리 em{color:var(--muted);font-style:normal}
+article.분석{max-width:70ch;font-size:1.02rem;line-height:1.8}article.분석 h3{font-size:1.12rem;margin:28px 0 8px}article.분석 p{margin:0 0 14px}article.분석 ul,article.분석 ol{margin:0 0 14px;padding-left:1.3em}article.분석 li{margin:4px 0}article.분석 img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:10px;margin:8px 0 4px}article.분석 em{color:var(--muted)}article.분석 figure{margin:8px 0 18px}article.분석 figcaption{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:6px;padding-left:10px;border-left:3px solid var(--rule)}article.분석 table{border-collapse:collapse;margin:0 0 14px}article.분석 td,article.분석 th{border-bottom:1px solid var(--rule);padding:6px 12px;text-align:left}
+.명제{margin:0 0 12px;color:var(--muted);font-size:.95rem;max-width:72ch}.명제 span{font-weight:700;color:var(--ink);margin-right:6px}.쇼츠틀{display:grid;grid-template-columns:260px minmax(0,1fr);gap:20px;align-items:start}.쇼츠{width:260px;max-width:100%;border-radius:12px;border:1px solid var(--rule);background:#000}.쇼츠글 td{white-space:normal}@media (max-width:640px){.쇼츠틀{grid-template-columns:1fr}}.구조틀{background:var(--sheet);border:1px solid var(--rule);border-radius:12px;padding:12px;overflow-x:auto}.구조도{display:block;width:100%;min-width:720px;height:auto}.구조틀{background:#fbfaf6}.구조도 text{font-family:inherit;fill:var(--ink)}.구조도 .제{font-size:15px;font-weight:700}.구조도 .작{font-size:12px;fill:var(--muted)}.구조도 .작진{font-size:13px;font-weight:600}.구조도 .묶{font-size:13px;font-weight:600;fill:var(--muted)}
+@media (max-width:640px){main{padding:32px 16px 64px}th,td{padding:8px 10px}h2{margin-top:44px}}
+.실험번호{color:var(--muted);margin:0 0 6px;font-weight:600}.목표줄{margin:0 0 10px;padding:8px 12px;border-radius:8px;background:#eef1f6;font-size:14px;line-height:1.5}.목표줄.경고{background:#fff4e5;border-left:4px solid #ec8a12}.판정{display:block;border-radius:10px;padding:10px 14px;font-weight:600;line-height:1.55;max-width:none}details{margin-top:18px}summary{cursor:pointer;font-weight:700}ul.결정 li{margin:8px 0}td.결과{font-weight:700;white-space:nowrap}td.지지{color:#1f7a3e}td.기각{color:#b42318}td.일부{color:#b25e09}td.약함{color:#b25e09}td.보류{color:#3d5a80}td.미검증{color:var(--muted)}img{max-width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;background:#fff}</style></head><body><main><header><p class="실험번호">실험 m2_tr0345_h098_특징선컷</p><p class="목표줄 경고">목표 G1.2 view 모음 → 파츠별 CAD code(CadQuery · 그 전 「3 면도 → 파츠별 CAD」 · 지금 M2 는 위 · 앞 · 옆 고정 세 장만 받음 → 아무 각도 N 장으로 바꿀 것 · 11-20) · G1 첫 제품 — 피규어 · 메카 사진 여러 장 + 치수 → 숨은선 3 면도 + 파츠별 CAD · G0 임의의 이미지 → CAD 코드 · 빌린 가정 1: 정답3D · 갚는 계획: 정답 만들기 — 특징선 cut 이 살리면 열린 홈(노치) · 곡면 위 홈으로 넓히고, 피처 자리를 view 에서 찾는 판으로 넘김 · 목표 시험지 값: 안 잼 (!)</p><h1>정답 조각 메시의 이면각(35°) 모서리 사슬이 이룬 닫힌 고리를 그 면 위 스케치로 cutBlind 해 윤곽 바탕에 덧붙이면, 기계 영역의 어려운 꺾인 디테일(홈 · 슬롯 · 포켓)을 가짜 없이 살리는가?</h1><dl class="meta"><div><dt>종류</dt><dd>진단</dd></div><div><dt>쓰임새</dt><dd>디테일 층 — 몸통(윤곽 바탕) 유지 + 피처 인식 → 피처 재구성(외부평가 셋 다 표준으로 봄) · 꺾인 홈 · 슬롯 · 포켓</dd></div><div><dt>코드</dt><dd></dd></div></dl><div class="표"><table class="가설"><thead><tr><th>가설</th><th>주장</th><th>결과</th><th>근거</th></tr></thead><tbody><tr><td>m2-H98</td><td>이면각 모서리 사슬 닫힌 고리 스케치 cutBlind 는 기계 영역의 어려운 꺾인 디테일을 가짜 없이 살린다</td><td class="결과 기각">기각</td><td>대상 9 가운데 살림 2(0-1 · 0-2 · 영역 0 옆면 사각 오목 · 두 눈 같음) · 15 짜리 2/15 · 컷이 생긴 영역 0 · 16 · 38 뿐(19 영역 안쪽 고리 8 · 컷 4 · 대상 칸 안 후보 면 조각은 있었고 메시 끝 · 바깥 고리 · 작음으로 버려짐) · 16 컷 속 정답 안 몫 0.232 &gt; 0.2 · 38 컷 입구가 바탕 안 · 가짜 1/3(16 끝면 · 한 눈 「있음?」 · 보수 규칙) · 19 영역 모두 유효 · 법칙 L70 · L83 예측 기각과 같음</td></tr></tbody></table></div><details><summary>결정 표(돌리기 전에 정함)</summary><ul class="결정"><li><b>만약</b> 지지<br><b>다음</b> 열린 홈(노치) · 곡면 위 홈 판(다음 H)</li><li><b>만약</b> 기각<br><b>다음</b> 앞단 확인으로 가름 — 칸에 고리가 아예 없음(메시에 닫힌 꺾임 고리가 없음 · 열린 홈) 인지 · 있는데 규칙(광선 · 평면 RMS)이 버렸는지 보고 다음 진단</li><li><b>만약</b> 약함<br><b>다음</b> 가짜 꼴을 보고 규칙 하나 조임</li></ul></details></header><h2>분석</h2>
+<h3>한 줄로</h3>
+<p><strong>물음</strong>: 정답 조각 메시의 이면각 35° 모서리로 둘러싼 평면 조각의 안쪽 닫힌 고리를 찾아, 그 고리 안을 파임 깊이만큼 프리즘 cut 하면 홈 · 슬롯 · 포켓 · 패널라인을 살리는가?</p>
+<p><strong>답</strong>: 아니었습니다. 대상 9 개 가운데 살린 것은 2 개(0-1 · 0-2, 영역 0 옆면의 세로 사각 오목)입니다. 결과는 <strong>기각</strong> 이고, 조사 세션의 법칙 예측(L70 · L83 · 기각)과 같습니다.</p>
+<h3>왜 이 실험을 했나</h3>
+<p>외부 평가 셋이 모두 「특징선(이면각) → 닫힌 고리 → 면 위 스케치 → cut」 을 홈 · 슬롯의 표준으로 냈습니다. 출처로 든 「Design X Trace Feature Line」 은 조사 세션 원문 확인에서 없는 기능이었습니다(출처 어긋남).</p>
+<h3>바꾼 것 하나</h3>
+<p>윤곽 바탕 CadQuery 글 끝에, 안쪽 닫힌 고리마다 프리즘 cut 을 덧붙였습니다(입구는 바탕 밖까지 · 깊이 = 파임 t 의 10 백분위 · 관통은 뚫림 100 % 일 때만).</p>
+<h3>결과</h3>
+<p><img alt="대상 · 밖 항목마다 정답 | A | B(가림 · 짝.json) — 0-1 · 0-2 만 이번 열에 사각 오목" src="결과_pc1.png" /></p>
+<div class="표"><table>
+<thead>
+<tr>
+<th></th>
+<th>값</th>
+<th>문턱</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>살림(대상 9 · 결과 전에 얼림)</td>
+<td>2 / 9 = 0.22</td>
+<td>지지 ≥ 0.5 · 기각 ≤ 0.49</td>
+</tr>
+<tr>
+<td>살림(15 짜리 · 참고)</td>
+<td>2 / 15</td>
+<td>—</td>
+</tr>
+<tr>
+<td>컷이 생긴 영역</td>
+<td>0 · 16 · 38</td>
+<td>—</td>
+</tr>
+<tr>
+<td>가짜(컷 있는 영역 분모 · 보수)</td>
+<td>1 / 3(16)</td>
+<td>지지 ≤ 0.34</td>
+</tr>
+<tr>
+<td>가짜(겉에 보이는 컷 영역 분모 · 참고)</td>
+<td>1 / 2(38 컷은 입구가 바탕 안)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>유효 고체</td>
+<td>19 / 19</td>
+<td>—</td>
+</tr>
+<tr>
+<td>합성 관문</td>
+<td>30 / 30</td>
+<td>관문</td>
+</tr>
+</tbody>
+</table></div>
+<p><img alt="컷이 생긴 영역 — 이번이 바탕과 달라 보인 곳은 영역 0 옆면 · 영역 16 끝면뿐" src="결과_pc2.png" /></p>
+<h3>왜 이렇게 나왔나</h3>
+<p><strong>확인한 것</strong></p>
+<ul>
+<li>19 영역에서 안쪽 닫힌 고리는 8 개였고 컷은 4 개(0 에 2 · 16 · 38)였습니다(잼.json 기록.고리 · 컷). 16 의 고리 3 개는 「면 그 자체 · 몸 안 출발」, 19 의 1 개는 「안쪽 점 적음」 으로 버려졌습니다. 영역 19 는 면 조각이 61,818 개로 쪼개졌고 그중 59,689 개가 「작음」 이었습니다.</li>
+<li><strong>대상 칸 안에는 후보 면 조각이 있었고, 규칙이 버렸습니다</strong>(잼.json 앞단 확인):</li>
+</ul>
+<div class="표"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>칸 안 후보</th>
+<th>버린 까닭(주)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2-1</td>
+<td>3</td>
+<td>메시 끝 2 · 바깥 고리 1</td>
+</tr>
+<tr>
+<td>4-2</td>
+<td>24</td>
+<td>메시 끝 22</td>
+</tr>
+<tr>
+<td>13-3</td>
+<td>12</td>
+<td>메시 끝 11</td>
+</tr>
+<tr>
+<td>16-6</td>
+<td>845</td>
+<td>작음 752 · 바깥 고리 77</td>
+</tr>
+<tr>
+<td>18-3</td>
+<td>183</td>
+<td>바깥 고리 86 · 작음 54 · 메시 끝 33</td>
+</tr>
+<tr>
+<td>0-1 · 0-2</td>
+<td>19</td>
+<td>컷 2(서로 다른 자리 · 중심 (0.37, 0.20) · (0.07, 0.41))</td>
+</tr>
+<tr>
+<td>- 영역 16 의 컷은 「속 정답 안 몫 0.232」 로 결과 전 문턱(맞는 파임 ≤ 0.2)을 넘습니다. 한 눈의 「가짜 있음?」 을 숫자도 받칩니다.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- 영역 38 의 컷은 「윗면 바탕 밖 몫 0.0」 입니다. 입구가 바탕 안이라 겉에 안 보이는 속 빈 곳이고, 두 눈 모두 「같은 그림」 이라 한 까닭입니다.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- 두 눈 모두 「이번이 바탕과 달라 보인 곳은 0-1 · 0-2 · 0-3 · 영역 16 끝면뿐 · 나머지는 같은 그림」 이라고 했습니다.</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>- 합성(저다각 · 잡음 0.002L · 법선 잡음 · 기운 판 · 열린 면 · 뒤집힌 면)은 30 / 30 이었습니다.</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>짐작 (아직 확인 안 함)</strong></p>
+<ul>
+<li>실제 조각 메시는 열려 있고(19 영역 모두 watertight 아님) 잘게 나뉘어 있어서, 홈 둘레가 「메시 끝」 이나 「작은 조각」 으로 끊기는 것 같습니다. 「잘게 나누고 잡음 0.002L」 합성(관문 밖 참고)에서도 홈 다섯 판을 모두 놓쳤습니다(「잘게 · 잡음 0」 판은 관문 통과).</li>
+<li>H97(구멍)과 같은 꼴입니다. 합성에서는 되고, 실제 조각에서는 앞단(면 조각 · 고리)이 디테일을 내지 못합니다.</li>
+</ul>
+<h3>한계</h3>
+<ul>
+<li>살림 2 개는 모두 영역 0(꼭짓점 57 · 평면 넓이몫 1.0 인 저다각 평면 상자)에서 나왔습니다. 규칙이 실제 조각에서 산 곳은 이런 상자뿐입니다.</li>
+<li>합성의 열린 메시는 「바닥 면 하나 뺌」 뿐이라, 디테일 둘레 자체가 메시 끝인 실제 꼴을 대조하지 못했습니다.</li>
+<li>눈검토.json 에는 짝으로 푼 결과만 있고, 검토자의 A/B 원답은 이 보고 「검토」 절 아래 대화 기록에만 있습니다.</li>
+<li>대상 / 밖 표는 결과 전에 준비 서브 에이전트가 꼬리표 설명으로 정했고, 38-5 는 입력 숫자(영역 38 평면 넓이몫 0.092)를 본 뒤 「밖」 으로 뺐습니다(결과 전).</li>
+<li>가짜 「영역 16 끝면 구멍」 은 한 눈만 「있음?」 이었고 정답 끝면에도 구멍이 있어 애매합니다. 보수 규칙대로 가짜로 셌습니다.</li>
+<li>눈 검토 그림 해상도로는 13-3 · 38-7 같은 작은 디테일이 정답에서도 희미합니다.</li>
+</ul>
+<h3>배운 것과 다음</h3>
+<p>결정 표 기각입니다. 「칸에 후보가 아예 없나, 규칙이 버렸나」 는 앞단 확인으로 이미 답이 났습니다 — 후보는 있고 규칙(메시 끝 · 바깥 고리 · 작음)이 버렸습니다. 다음 판은 버린 까닭 가운데 어느 규칙을 풀면 대상 칸에 고리가 생기는지로 좁힙니다(예: 메시 끝 고리 허용 · 포켓 바닥 면의 바깥 고리 쓰기 · 작은 조각 합치기). 구멍(H97)도 합성은 되고 실제에서 막힌 같은 꼴입니다.</p>
+<h3>결과 전 검토</h3>
+<p>맥락 없는 서브 에이전트 — 16 개 지적(법선 · 열린 메시 끝 고리 · 바깥 고리 · 격자 간격 · 관통 깊이 · 바탕 밖 입구 · 앞단 기록 · 보수 규칙 · 칸에 컷 0 이면 살림 아님 · 대상 / 밖 표 · 이음 선 깊이 · 잘게 나눈 판 · 가짜 분모 · 숫자 보조). 준비 서브 에이전트가 결과 전에 반영했고(81eb9d7e), 깊이는 「최소 t」 대신 「10 백분위」 로 바꿨습니다(잡음 한 점에 끌려 관문이 짐).</p>
+<h2>검토</h2>
+<p>맥락 없는 서브 에이전트(결과 뒤 · 폴더 안 파일만):</p>
+<ol>
+<li>계산 · 짝 풀이 맞음 · 기각 그대로. → 그대로.</li>
+<li>눈검토.json 에 A/B 원답이 없음. → 한계에 적음.</li>
+<li>0-1 · 0-2 가 같은 컷 한 쌍으로 채워졌을 수 있음. → 컷 두 개는 중심이 달라 따로임(확인 · 같은 높이는 같은 옆면이라서).</li>
+<li>「고리 5 개」 는 틀림 — 잼으로 고리 8 · 컷 4. → 제 실수 · 고침(카드 근거 · 세줄도).</li>
+<li>「잘게 나눈 합성에서도」 에 「잡음」 이 빠져 뜻이 반대. → 고침.</li>
+<li>38 컷은 입구가 바탕 안(겉에 안 보임). → 확인에 넣음 · 참고 가짜 분모 1/2.</li>
+<li>16 컷은 속 정답 안 몫 0.232 &gt; 0.2 · 숫자도 가짜를 받침. → 확인에 넣음.</li>
+<li>「고리로 안 이어지는 것 같다」 는 앞단 확인 숫자로 이미 「후보는 있고 규칙이 버렸다」. → 확인으로 옮기고 표를 붙임.</li>
+<li>살림은 저다각 상자 영역 0 뿐. → 한계에 넣음.</li>
+<li>디테일 둘레가 메시 끝인 합성 판이 없음. → 한계에 넣음.</li>
+<li>다음 결정을 「버린 규칙 가운데 무엇을 풀면 고리가 생기나」 로 좁힘. → 고침.</li>
+</ol></main></body></html>
